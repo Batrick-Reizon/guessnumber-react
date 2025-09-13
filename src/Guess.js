@@ -51,6 +51,11 @@ function Guess() {
             setinput("")
             return
         }
+
+        if(!input.trim()) {
+            alert("Please enter a number to continue")
+            return
+        }
         
     const random = Math.floor(Math.random()*max)+1
     setgenerate(random)
